@@ -18,10 +18,10 @@ function add(a, b) {
 }
 
 function validation() {
-    if (age > 18) {
-        console.log("You are an adult.");
-    } else {
+    if (age < 18) {
         console.log("You are a minor.");
+    } else {
+        console.log("You are an adult.");
     }
 }
 validation();
